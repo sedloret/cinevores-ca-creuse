@@ -5,9 +5,9 @@
 <title>Le désert a faim</title>
 <meta name="claude:search" content="Jeu de serpent (snake) en français pour les soirées Cinévores, dans un univers de désert sombre et réaliste. On incarne un ver des sables géant qui reprend l'épice, plonge sous les dunes et engloutit récolteuses, légions et traqueurs. Trois actes, score, vies et formulaire d'envoi du score.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Tu étais là avant les hommes. Avant l'épice, avant la guerre, avant leur prophète. Reprends le désert, et tente de gagner une surprise.">
+<meta name="description" content="Tu étais là avant les hommes. Avant l'épice, avant la guerre, avant leur prophète. Reprends le désert.">
 <meta property="og:title" content="Cinévores · Le désert a faim">
-<meta property="og:description" content="Tu étais là avant les hommes. Avant l'épice, avant la guerre, avant leur prophète. Reprends le désert, et tente de gagner une surprise.">
+<meta property="og:description" content="Tu étais là avant les hommes. Avant l'épice, avant la guerre, avant leur prophète. Reprends le désert.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sedloret.github.io/cinevores-ca-creuse/">
 <meta property="og:image" content="https://sedloret.github.io/cinevores-ca-creuse/partage-desert.jpg">
@@ -219,7 +219,7 @@
   <div class="cards">
     <div class="card"><h2>La loi du sable</h2><ul id="how"></ul></div>
     <div class="card"><h2>Ceux qui troublent le désert</h2><ul id="foes"></ul>
-      <h2 style="margin-top:40px">Une surprise à gagner</h2><p>Traverse les trois actes, puis envoie ton score avec ton email pour tenter de gagner la surprise. Tu as 3&nbsp;vies par partie et autant de tentatives que tu veux.</p></div>
+      <h2 style="margin-top:40px">Ton score</h2><p>Traverse les trois actes, puis envoie ton score à Cinévores. Tu as 3&nbsp;vies par partie et autant de tentatives que tu veux.</p></div>
   </div>
   <p class="mut foot">Un jeu Cinévores pour célébrer la sortie de Dune&nbsp;3. Création amateur et originale, sans lien avec le film ni ses ayants droit. Rien ici ne dévoile l'histoire du film.</p>
 </section>
@@ -248,12 +248,12 @@
       <input type="checkbox" id="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div id="err" class="hidden" role="alert">L'envoi n'est pas passé. Vérifie ta connexion et réessaie, ton score est gardé sur cet appareil. Sinon, <a id="mailto" href="#">envoie-le depuis ta boîte mail</a> à <span id="mailTxt"></span>.</div>
       <button class="btn" id="send">Envoyer mon score</button>
-      <p class="mut">Ton email et ton score sont transmis à Cinévores, uniquement pour te contacter au sujet de la surprise.</p>
+      <p class="mut">Ton email et ton score sont transmis à Cinévores, uniquement pour te contacter au sujet de ton score.</p>
     </form>
   </div>
   <div class="card panel hidden" id="done" tabindex="-1">
     <h2>Score envoyé, merci <span id="doneName"></span></h2>
-    <p>Si tu gagnes, on t'écrit à <b id="doneMail"></b>.</p><p>Ton code de partie, à garder&nbsp;:</p><div class="code" id="doneCode"></div>
+    <p>Envoyé avec l'adresse <b id="doneMail"></b>.</p><p>Ton code de partie, à garder&nbsp;:</p><div class="code" id="doneCode"></div>
   </div>
   <div class="card panel"><h2>Détail du score</h2><table class="num" id="detail"></table></div>
   <button class="btn ghost" id="replay">Rejouer</button>
